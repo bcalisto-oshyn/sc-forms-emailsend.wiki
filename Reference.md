@@ -13,7 +13,8 @@
 - Install the `Sitecore Forms Send Email Action Items.zip` package in your Sitecore 9 instance
 - Make sure you update the Sitecore NuGet packages in the solution to match your target Sitecore 9 version (the version being used in the checked-in project is 9.0.171219, that is Sitecore 9.0 Update-1)
 - Build the solution
-- Copy the compiled Oshyn.Modules.Forms.EmailSubmitAction.dll (and .pdb if you are debugging) to your Sitecore 9 `Website\bin` directory.
+- Copy the compiled Oshyn.Modules.Forms.EmailSubmitAction.dll (and .pdb if you are debugging) to your Sitecore 9 installation `Website\bin` directory.
+- Copy file `sitecore\shell\client\Applications\FormsBuilder\Layouts\Actions\SendEmail.js` to the same location in your Sitecore 9 installation (create the appropriate folders if needed).
 
 ## Quick Reference
 
