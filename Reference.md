@@ -14,3 +14,17 @@
 - Make sure you update the Sitecore NuGet packages in the solution to match your target Sitecore 9 version (the version being used in the checked-in project is 9.0.171219, that is Sitecore 9.0 Update-1)
 - Build the solution
 - Copy the compiled Oshyn.Modules.Forms.EmailSubmitAction.dll (and .pdb if you are debugging) to your Sitecore 9 `Website\bin` directory.
+
+## Quick Reference
+
+### Oshyn.Modules.Forms.EmailSubmitAction
+
+- `Actions\SendEmailAction.cs` contains the full logic of the Send Email action.
+- `Models\CustomSmtpModel.cs` is an object for custom SMTP configuration.
+- `Models\SendEmailModel.cs` is an encapsulation of the data to send in an email.
+- `sitecore\shell\client\Applications\FormsBuilder\Layouts\Actions\SendEmail.js` contains the front-end logic to display the action's interface to the user (uses Sitecore SPEAK)
+
+### Oshyn.Modules.Forms.EmailSubmitAction.Tests
+
+- `Invoke\InvokeSendEmailAction.cs` contains a wrapper for the `SendEmailAction.cs` file so it can be tested.
+- `SendEmailActionTests.cs` contains very simple XUnit tests for the module.
