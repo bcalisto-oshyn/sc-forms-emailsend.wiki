@@ -3,6 +3,7 @@
 ## Development Requirements
 
 - Visual Studio 2017 with .NET Framework 4.6
+- Configure Sitecore NuGet source (https://sitecore.myget.org/F/sc-packages/api/v3/index.json) in VS2017
 - Local Sitecore 9 installation for testing
 
 ## Environment Setup
