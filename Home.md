@@ -1,1 +1,1 @@
-Welcome to the sc-forms-emailsend wiki!
+Please go to the [Reference](Reference) page for more information.
