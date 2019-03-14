@@ -29,3 +29,4 @@
 
 - `Invoke\InvokeSendEmailAction.cs` contains a wrapper for the `SendEmailAction.cs` file so it can be tested.
 - `SendEmailActionTests.cs` contains very simple XUnit tests for the module.
+- You will need a valid `license.xml` to be able to run tests. Place it at the same level as the test project's csproj file.
